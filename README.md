@@ -153,4 +153,4 @@ Le fichier `.gitignore` exclut notamment :
 
 ## Auteur
 
-<Prénom Nom> — projet réalisé dans le cadre du mini-projet MLOps.
+Imen Souidi — projet réalisé dans le cadre du mini-projet MLOps.
